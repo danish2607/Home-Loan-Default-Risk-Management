@@ -1,9 +1,8 @@
 # Home Loan Default – Risk Management
 
-**Project ID:** PRCP-1006  
 **Domain:** Banking  
 **Project Type:** Classification
-**Submitted BY:DANISH KHAN 
+**Submitted BY**:DANISH KHAN 
 ## Project Overview
 
 This project focuses on analysing loan applicant information and historical financial records to identify factors associated with loan defaults.
